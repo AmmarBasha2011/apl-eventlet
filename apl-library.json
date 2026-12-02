@@ -1,0 +1,20 @@
+{
+  "name": "eventlet",
+  "package": "eventlet",
+  "version": "1.0.0",
+  "title": "مكتبة eventlet — شبكات متزامنة بالخضراء للغة APL",
+  "description": "شبكات متزامنة بالخضراء. كلمات عربية للغة APL تلف حزمة eventlet.",
+  "entry": "eventlet_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "eventlet"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "eventlet"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-eventlet"
+}
