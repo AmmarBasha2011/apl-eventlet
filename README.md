@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة eventlet للغة APL
 
 شبكات متزامنة بالخضراء. كلمات عربية للغة APL تلف حزمة Python الحقيقية `eventlet`.
